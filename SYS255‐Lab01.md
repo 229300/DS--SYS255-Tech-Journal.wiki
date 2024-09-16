@@ -1,0 +1,1 @@
+I was unfamiliar with a lot of things in this lab.  In my experience with Vsphere, it was already presetup and all I had to do was power on the VM and launch the Web Console.  I learned how to navigate to the settings of all 4 VMs.  
