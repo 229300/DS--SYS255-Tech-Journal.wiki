@@ -1,0 +1,131 @@
+1. Edit settings change WAN to LAN
+2. In dhcp
+3. Login to the root with the assigned username and password
+4. Assign the IP addresses
+
+Check the status with **ifconfig**
+
+5. Type command **nmtui**
+
+-Select **Edit a connection**
+
+-Select **ens192**
+
+-Change IPv4 to **Manual**
+
+-Select **Show**
+
+-Input address information
+
+In this case:
+
+-IP and Netmask: 10.0.5.3 /24
+
+-Gateway: 10.0.5.2
+
+-DNS: 10.0.5.5
+
+-Search Domain: **daniel.local**
+
+-Make sure there's an **X** in **Automatically Connect**
+
+-Select OK
+
+-Set Hostname
+
+-In this case: **dhcp01-daniel**
+
+-Select Quit
+
+6. Type ifconfig to see if the connections are up
+
+If this fails type command **systemctl restart network**
+
+7. Type **exit**
+8. To add my info type **useradd daniel**
+
+-this makes my username daniel
+
+9. Type **passwd** and set info
+10. Next to gain admin privileges type **usermod -aG wheel daniel**
+
+-Type exit again
+
+11. Type sudo -1
+12. Inside **ad01** use lab 2 to add a PTR record for dhcp01
+
+-Test this by pinging dhcp01 from wks01
+
+13. Now inside the **adm** version of my wks01 type **ping -n 1 dhcp01-daniel**
+
+-in this case there's a reply from 10.0.5.3 which is the dhcp01 IP address,
+
+14. Now **hostname**
+
+-should display wks01-daniel
+
+15. Now **ssh daniel@dhcp01-daniel**
+
+-type yes if the authenticity can't be established
+
+**Note: When you login via SSH or locally, you land in the logged-in users home directory (~).  The pwd command shows you this**
+
+16. 
+![Screenshot 2024-09-23 11 06 17 PM](https://github.com/user-attachments/assets/ec2df163-5352-4e5e-95c5-4a1c6b351de7)
+![Screenshot 2024-09-23 11 09 24 PM](https://github.com/user-attachments/assets/fd5ad537-83ab-480c-9fe9-6186b0c41533)
+![Screenshot 2024-09-23 11 09 55 PM](https://github.com/user-attachments/assets/ca03f887-635e-40d5-9670-436e43d35005)
+![Screenshot 2024-09-23 11 10 44 PM](https://github.com/user-attachments/assets/1e5dfe61-af0f-4065-8bac-70ce712f4121)
+![Screenshot 2024-09-23 11 11 11 PM](https://github.com/user-attachments/assets/4a4ef78f-3d2d-472d-9485-38788bc23054)
+
+17. Commands in order
+
+-pwd
+
+-cd /home
+
+-ls
+
+-cd ..
+
+-ls -1
+
+-man hier
+
+-cd ~
+
+-pwd
+
+-mkdir sys255
+
+-cd sys255/
+
+-pwd
+
+-yum install -y tree
+
+-sudo yum install tree
+
+-groups daniel wheel
+
+-pwd (just to check where I am)
+
+-sudo -i (to go to root)
+
+-whoami
+
+-pwd (if I want)
+
+-exit
+
+-whoami
+
+-pwd
+
+18. Command **history** in sys255 folder
+
+**Note: Hidden Files:  Go to your home directory and do a normal ls.  Follow that by the ls -la command.  This command lists those hidden files**
+19. 
+![image](https://github.com/user-attachments/assets/a8dd6a8c-f7c1-4572-9221-5b8ea830479a)
+
+20. 
+![image](https://github.com/user-attachments/assets/ab3a8507-815c-4f38-8306-b4411e67e900)
