@@ -6,17 +6,32 @@ Inside the fw01 VM, I have to make sure the first network adaptor is connected t
 
 **New**
 
-Open File Explorer --> Right-click on “This PC” --> Click “Properties” --> Click on “Change Settings” --> Click “Change” next to “To rename this computer…” --> Then type: wks01-yourfirstname --> Check “firstname” to your real first name.
+Edit Settings for fw01 --> Network Adaptor 1 = WAN
+
+Network Adaptor 2 = daniel.scott LAN
+
+Boot Up --> Assign Interfaces --> WAN is associated with first interface/ adaptor
+
+LAN is associated with 2nd interface/ adaptor
+
+**Do Not configure VLANs, Do Not use DHCP, Only WAN has Upstream in LAN I'm the upstream, 24 bit subnet mask, No IPv6, Use the gateway as your IPv4 name server**
+
+WAN = em0 --> LAN = em1
+
+WAN = 10.0.17.113 --> LAN = 10.0.5.2 --> **WAN ONLY** Upstream = 10.0.17.2
+
+**Open File Explorer --> Right-click on “This PC” --> Click “Properties” --> Click on “Change Settings” --> Click “Change” next to “To rename this computer…” --> Then type: wks01-yourfirstname --> Check “firstname” to your real first name.**
 
 ![image](https://github.com/user-attachments/assets/9b4bd7d0-f900-481e-9dbb-2f0c15f8efd9)
 
 
+In Windows Search:
 
-lusrmgr.msc
+type lusrmgr.msc
 
 Under Administrator --> Navigate to New User
 
-Username = Fullname --> daniel.scott-loc
+Username and Fullname --> daniel.scott-loc
 
 Description = New Local Admin Acct --> Password never expires
 
@@ -46,7 +61,7 @@ Default Gateway = 10.0.5.2
 
 Navigate to pfsense via wks01
 
-Open Google Chrome --> Type 10.0.52
+Open Google Chrome --> Type 10.0.5.2
 
 Username = admin --> Password = pfsense
 
