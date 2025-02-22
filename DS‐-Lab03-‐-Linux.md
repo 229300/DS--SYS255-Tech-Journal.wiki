@@ -1,9 +1,7 @@
 1. Edit settings change WAN to LAN
 2. In dhcp
-3. Login to the root with the assigned username and password
-4. Assign the IP addresses
-
-Check the status with **ifconfig**
+3. Login to the root with the assigned **username = root** and **password = Ch@mpl@1n!22** (In Canvas) 
+4. Type **ifconfig** to check if IP address is assigned
 
 5. Type command **nmtui**
 
@@ -11,7 +9,7 @@ Check the status with **ifconfig**
 
 -Select **ens192**
 
--Change IPv4 to **Manual**
+-Navigate to IPv4 and Change it to **Manual by pressing enter**
 
 -Select **Show**
 
@@ -25,13 +23,15 @@ In this case:
 
 -DNS: 10.0.5.5
 
--Search Domain: **daniel.local**
+-Search Domain(s): **daniel.local**
 
 -Make sure there's an **X** in **Automatically Connect**
 
 -Select OK
 
--Set Hostname
+-Select Back
+
+-Set System Hostname
 
 -In this case: **dhcp01-daniel**
 
@@ -39,19 +39,29 @@ In this case:
 
 6. Type ifconfig to see if the connections are up
 
+Should look like -->![image](https://github.com/user-attachments/assets/15148c3c-8136-457b-aea6-707024606240)
+
+
 If this fails type command **systemctl restart network**
 
-7. Type **exit**
+7. Type **exit** --> Log back into root
 8. To add my info type **useradd daniel**
 
--this makes my username daniel
+**-this makes my username = daniel**
 
-9. Type **passwd** and set info
+9. Type **passwd daniel** and set info (In Phone Notes)
 10. Next to gain admin privileges type **usermod -aG wheel daniel**
 
 -Type exit again
 
-11. Type sudo -1
+11. Type **sudo -i (To go into Root)** --> Retype Password
+
+-If everything is done right **ping google, ad01, and fw01**
+
+## Commands
+-**ping -c1 google.com, ping -c1 ad01-daniel, ping -c1 fw01-daniel**
+
+
 12. Inside **ad01** use lab 2 to add a PTR record for dhcp01
 
 -Test this by pinging dhcp01 from wks01
