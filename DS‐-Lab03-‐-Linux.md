@@ -42,7 +42,7 @@ In this case:
 Should look like -->![image](https://github.com/user-attachments/assets/15148c3c-8136-457b-aea6-707024606240)
 
 
-If this fails type command **systemctl restart network**
+_If this fails type command **systemctl restart network**_
 
 7. Type **exit** --> Log back into root
 8. To add my info type **useradd daniel**
@@ -60,15 +60,35 @@ If this fails type command **systemctl restart network**
 
 ## Commands
 -**ping -c1 google.com, ping -c1 ad01-daniel, ping -c1 fw01-daniel**
+![image](https://github.com/user-attachments/assets/926eb6ed-0952-4c16-beb7-1e22e0f3be35)
+
+***
 
 
 12. Inside **ad01** use lab 2 to add a PTR record for dhcp01
+
+Now in the Left Side Menu Select: DNS --> Right-click AD01-DANIEL and **select DNS Manager**
+***
+
+
+## Flashback to Lab 2 --> Forward Lookup Zone
+First Inside **ad01-daniel.daniel.local** --> Open Forward Lookup Zones Folder --> Select and Open **daniel.local**
+
+Right Click **daniel.local** --> Select **New Host (A or AAAA)** --> Under Name: Type **dhcp01-daniel** --> IP = 10.0.5.3 --> Check **Create associated PTR Record**
+
+# REVERSE LOOKUP IS ALREADY MADE THIS TIME
+
+
+**Press: 
+<img width="25" alt="image" src="https://github.com/user-attachments/assets/f9f2e402-f5e4-4e96-8f43-3a021e6731ec" />
+to reload the screen to see --> ![image](https://github.com/user-attachments/assets/f89ac975-f6ee-4fd3-82d1-2e3e0ea2bb39)
 
 -Test this by pinging dhcp01 from wks01
 
 13. Now inside the **adm** version of my wks01 type **ping -n 1 dhcp01-daniel**
 
--in this case there's a reply from 10.0.5.3 which is the dhcp01 IP address,
+-in this case there's a reply from 10.0.5.3 which is the dhcp01 IP address, Should Look Like --> ![image](https://github.com/user-attachments/assets/f6f4be9e-0e2a-47c2-90d7-b4b6e68d69c1)
+
 
 14. Now **hostname**
 
