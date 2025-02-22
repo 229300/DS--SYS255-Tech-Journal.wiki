@@ -96,7 +96,7 @@ Now in the Left Side Menu Select: DNS --> Right-click AD01-DANIEL and **select D
 ## Forward Lookup Zone
 First Inside **ad01-daniel.daniel.local** --> Open Forward Lookup Zones Folder --> Select and Open **daniel.local**
 
-Right Click **daniel.local** --> Select **New Host (A or AAAA)** --> Under Name: Type **fw01-daniel** --> Check **Create associated PTR Record**
+Right Click **daniel.local** --> Select **New Host (A or AAAA)** --> Under Name: Type **fw01-daniel** --> IP = 10.0.5.2 --> Check **Create associated PTR Record**
 
 # LEADS TO ERROR MUST DO REVERSE LOOKUP FIRST
 **We cannot get a hostname by IP address until we create a reverse lookup zone.**
