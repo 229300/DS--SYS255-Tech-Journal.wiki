@@ -123,7 +123,7 @@ to reload the screen to see --> ![image](https://github.com/user-attachments/ass
 
 -man hier (is the description of first level directories)
 
--cd ~
+-cd ~ (stands for change directories)
 
 -pwd
 
