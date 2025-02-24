@@ -117,25 +117,27 @@ to reload the screen to see --> ![image](https://github.com/user-attachments/ass
 
 -cd ..
 
--ls -1
+-1s 
 
--man hier
+-ls -l
+
+-man hier (is the description of first level directories)
 
 -cd ~
 
 -pwd
 
--mkdir sys255
+-mkdir sys255 (to create directory)
 
--cd sys255/
+-cd sys255/ 
 
 -pwd
 
 -yum install -y tree
 
--sudo yum install tree
+-sudo yum install tree (elevates priveleges) --> input password for dhcp
 
--groups daniel wheel
+-groups (Should display: daniel wheel)
 
 -pwd (just to check where I am)
 
@@ -151,7 +153,9 @@ to reload the screen to see --> ![image](https://github.com/user-attachments/ass
 
 -pwd
 
-18. Command **history** in sys255 folder
+-history (history | head -n 10/ probably won't work)
+
+18. 
 
 **Note: Hidden Files:  Go to your home directory and do a normal ls.  Follow that by the ls -la command.  This command lists those hidden files**
 19. 
