@@ -96,7 +96,7 @@ You know the drill
 Should look like:
 <img width="401" alt="image" src="https://github.com/user-attachments/assets/a555f072-0bf4-4082-bc91-2749ed20ee70" />
 
-Deliverables:
+## Deliverables:
 
 1. Open Powershell --> ipconfig /all
 
