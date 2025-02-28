@@ -44,8 +44,6 @@ Get the screen here:![image](https://github.com/user-attachments/assets/d3ec9528
 ## Creating a User Policy
 Select the SYS255 OU and Right Click --> Group policy object (GPO) --> Named: **sys255-desktop**
 
-(Might delete) Once created, right click on the object and select Edit
-
 **Add the custom-desktop group created earlier to the Security Filter**
 
 So Open SYS255 Folder and select sys255-desktop --> Add --> Type **custom-desktop** --> Check names --> Press Ok
@@ -75,3 +73,41 @@ Should look like -->![image](https://github.com/user-attachments/assets/5cb08649
 Select **Enable** --> Click Apply --> Ok --> Close the Group Policy editor
 
 # Deliverables
+1. In wks02 --> login to alice --> There should be no Recycle Bin --> screenshot desktop and the command: **gpresult /r**
+![image](https://github.com/user-attachments/assets/31014236-802a-412e-8567-429ea5212b99)
+
+2. 
+
+## Disable Last Login
+![image](https://github.com/user-attachments/assets/424b2818-e60a-4045-ad91-495a2166cb7a)
+
+Back to ad02 Server Manager --> Tools --> Group Policy Management
+
+In SYS255 Folder --> Right click Computers OU --> Create a GPO in this Domain called: **DisableLastLogin**
+
+Add the **DisableLastLogin** group to the Security Filter
+
+So Open Computers Folder and select DisableLastLogin --> Add --> Type **DisableLastLogin** --> Check names --> Press Ok
+
+In **Scope Tab** --> Right click **DisableLastLogin** --> Select edit --> This opens Group Policy Management Editor
+
+Open Software Settings Folder --> Open Windows Settings Folder --> Open Security Settings --> Open Local Policies
+
+Select Security Options --> Locate **Interactive logon: Don't display last signed-in**
+
+Should look like --> ![image](https://github.com/user-attachments/assets/2f78f654-e1fa-4ed8-a23e-d6883dd993a2)
+
+Double click it --> Select Enable --> Apply --> Should look like: ![image](https://github.com/user-attachments/assets/c9722ec5-0a77-44d1-ab1f-c7733f8d7314)
+
+On wks02 --> sign in to daniel.scott-adm and **open Powershell as an Admin**
+
+Type Commands: **gpupdate /force** and **gpresult /scope computer /r**
+
+Screenshot this^:
+![image](https://github.com/user-attachments/assets/f9b0e5fe-02c5-4817-bf2b-3fb5e6d5030f)
+![image](https://github.com/user-attachments/assets/0a327b5f-54c3-4431-a7a9-cd7e04fa62f9)
+
+3. Sign out of wks02 and screenshot the changes made
+
+![image](https://github.com/user-attachments/assets/80d3d58b-9244-46f1-a7c0-1bc4d2773860)
+
