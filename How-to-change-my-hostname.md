@@ -1,0 +1,1 @@
+Right click the windows button --> Select System --> Click Rename this PC --> dscott
