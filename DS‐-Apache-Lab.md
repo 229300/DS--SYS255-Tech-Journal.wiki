@@ -87,5 +87,10 @@ Everything should look like this after pressing the reload: ![image](https://git
 
 **Now inside the adm version of my wks01 type ping -n 1 web01-daniel or nslookup web01-daniel**
 
+Should display the yellow box **not** the red: ![image](https://github.com/user-attachments/assets/05454f50-4261-4434-bc69-536259dccf2f)
+
 ## In web01
-Type: sudo systemctl restart sshd --> Then check status sudo systemctl status sshd --> sudo yum install httpd -y
+Type: sudo systemctl restart sshd --> Then check status sudo systemctl status sshd --> sudo yum install httpd -y (or with no -y all it does is automatically select yes when downloading)
+
+Looks like: ![image](https://github.com/user-attachments/assets/0b3620ad-22c7-44e6-9af4-ade24936e851)
+
