@@ -81,10 +81,11 @@ Right Click daniel.local --> Select New Host (A or AAAA) --> Under Name: Type we
 
 # REVERSE LOOKUP IS ALREADY MADE THIS TIME
 
-Everything should look like: ![image](https://github.com/user-attachments/assets/33f6f5a8-bd45-4fc8-b5c7-53522f903bb6)
+Everything should look like this after pressing the reload: ![image](https://github.com/user-attachments/assets/2c893c4e-35c0-4ced-990b-11d218637a9f)
 
 -Test this by pinging web01 from wks02
 
-Now inside the adm version of my wks01 type ping -n 1 web01-daniel
+**Now inside the adm version of my wks01 type ping -n 1 web01-daniel or nslookup web01-daniel**
 
+## In web01
 Type: sudo systemctl restart sshd --> Then check status sudo systemctl status sshd --> sudo yum install httpd -y
