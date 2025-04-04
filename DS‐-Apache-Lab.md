@@ -71,8 +71,8 @@ So type I (to enter insert mode) --> Edit the yes to **no** --> Press esc to exi
 
 Now we have to restart sshd ## This didn't work for me bc the connection wasn't up
 
-Inside ad0 use lab 2 to add a PTR record for dhcp01
-Now in the2 Left Side Menu Select: DNS --> Right-click AD01-DANIEL and select DNS Manager
+Inside ad02 use lab 2 to add a PTR record for dhcp01
+Now in the2 Left Side Menu Select: DNS --> Right-click AD02-DANIEL and select DNS Manager
 
 ## Flashback to Lab 2 --> Forward Lookup Zone
 First Inside ad02-daniel.daniel.local --> Open Forward Lookup Zones Folder --> Select and Open daniel.local
@@ -93,4 +93,20 @@ Should display the yellow box **not** the red: ![image](https://github.com/user-
 Type: sudo systemctl restart sshd --> Then check status sudo systemctl status sshd --> sudo yum install httpd -y (or with no -y all it does is automatically select yes when downloading)
 
 Looks like: ![image](https://github.com/user-attachments/assets/0b3620ad-22c7-44e6-9af4-ade24936e851)
+
+Now type: sudo systemctl start httpd 
+
+sudo systemctl enable httpd (should display Created Skylink)
+
+sudo firewall-cmd --permanent --add-service=http
+
+sudo firewall-cmd --permanent --add-service=https
+
+sudo firewall-cmd --permanent --reload
+
+sudo systemctl status httpd
+
+Navigate to wks02: Open Google Chrome --> Type hhtp://web01-daniel/
+
+sudo rm /etc/httpd/conf.d/welcome.conf
 
