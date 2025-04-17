@@ -29,12 +29,12 @@ Should look like: ![image](https://github.com/user-attachments/assets/1dd16015-c
 
 Now Close Server Manager
 
-## Navigate to **Windows Tools**
+## Navigate to **Windows Tools** --> **Internet Information Services (IIS) Manager**
 ![image](https://github.com/user-attachments/assets/bee7cb79-722a-404d-bca9-76a36dbcc1cb)
 
 Since I renamed it to ad01-daniel (because that's what I'm used too), I expand **AD01-DANIEL** and then I expand **Sites**
 
-* Select Default Website
+* Select Default Web Site
 * Run **iexplore** (by typing into Windows Search), Microsoft Edge (I used this one), or Google Chrome and search up **localhost** or type the IP address of the machine
 In this case it is: **192.168.75.136**
 
