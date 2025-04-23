@@ -44,12 +44,16 @@ In this case it is: **192.168.75.136**
 ![image](https://github.com/user-attachments/assets/b1fbe08b-6bdc-4b84-aebc-f6b5ae28acdb)
 ***
 
+## Currently my local host looks like: 
+![image](https://github.com/user-attachments/assets/ab29bd8a-b145-41aa-bb72-02340b7171d8)
+***
 
-* Inside Right Click and Create a new Text Document --> Open it 
+
+* Now back inside **wwwroot**, Right Click and Create a new Text Document --> Open it 
 * Inside the Notepad doc type something like: 
 ![image](https://github.com/user-attachments/assets/ea6f2932-d4ef-4db0-ab65-283918cc60dc)
 ***
-Save as with the filename: **index.html**
+Save as, with the filename: **index.html**
 
 * Navigate back to Default Web Site --> Double Click Default Document --> Locate our **index.html** (not index.htm)
 * Select Move up on the right side until inxed.html is at the top:
@@ -59,5 +63,46 @@ Save as with the filename: **index.html**
 * In wwwroot a **web.config** CONFIG File should be there now:
 ![image](https://github.com/user-attachments/assets/694b0639-8be2-41bf-b9be-53a6116d121f)
 ***
+
+* After reloading the localhost it should now display what I typed in the .html Text File:
+![image](https://github.com/user-attachments/assets/7c1f0fcf-f4fb-41da-9f95-7dc9a823d16f)
+
+## I have now successfully setup my own localhost
+
+
+## Now it's time to download MySQL because it is the database that WordPress will use to store my website's content and settings
+* In Microsoft Edge I simply type: mysql --> Then I navigate to the: MySQL Community Server link
+
+* Choose the **8.0.42** version and the Operating System: Microsoft Windows
+
+* Select Go to Download Page and select the link on the bottom, looks like: 
+![image](https://github.com/user-attachments/assets/186f028c-73c7-43fa-a088-25dfef981ea2)
+***
+
+* Once downloaded I navigate to the folder --> I right click and **Install** MySQL
+* When I chose my setup type I chose Custom so I could specifically install what I wanted
+* I make sure **MySQL Server 8.0.42 - X64** and **MySQL Workbench 8.0.42 - X64** are to be installed: 
+![image](https://github.com/user-attachments/assets/b4a8840d-b1c8-4f95-8011-077dce7e305b)
+***
+
+* After both of those have completed I eventually setup a strong but memorable Password: (Hint for myself, think ad01 on vSphere)
+* Using all of the default settings I should arrive at this screen: 
+![image](https://github.com/user-attachments/assets/a218ca29-fc2e-49a6-b754-67ff376da73b)
+***
+
+* Before continuing I must provide the credentials that will be required for root privileges: 
+![image](https://github.com/user-attachments/assets/eb93e29e-d795-4afe-8101-5d3059286bc9)
+***
+
+* Now that the installation is complete MySQL Workbench should boot up on its own: 
+![image](https://github.com/user-attachments/assets/ee9dd37d-6426-4fa6-8030-00744f8670a6)
+***
+
+* I now select **Local instance MySQL80**, type the root password, and have now successfully logged into the Workbench
+* 
+
+![image](https://github.com/user-attachments/assets/e6936f47-5b1f-4c01-98e6-580f6448476b)
+
+
 ## Now I can access my own html document through localhost
 
