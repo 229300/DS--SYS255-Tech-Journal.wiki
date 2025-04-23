@@ -99,10 +99,12 @@ Save as, with the filename: **index.html**
 ***
 
 * I now select **Local instance MySQL80**, type the root password, and have now successfully logged into the Workbench
-* 
-
+* Next, I navigate to the **MySQL 8.0 Command Link Client**, using Windows Search, and run it
+* After logging in using my root password I type the following commands outlined in red:
 ![image](https://github.com/user-attachments/assets/e6936f47-5b1f-4c01-98e6-580f6448476b)
+***
 
+## Installing Wordpress
 
 ## Now I can access my own html document through localhost
 
