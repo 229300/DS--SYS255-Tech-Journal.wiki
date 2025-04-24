@@ -126,12 +126,25 @@ Save as, with the filename: **index.html**
 ***
 
 * I was originally under the impression that **MySQL** would be needed for this project because it's the database that stores my site's content and settings
-* I didn't know **php** is the code that runs wordpress while **MySQL** is the database that stores the settings.  They rely on each other in this case because without PHP, nothing would be processed or displayed to the user — and without MySQL, there would be no data for PHP to show
-* 
+* I didn't know **php** is the code that runs wordpress while **MySQL** is the database that stores the settings.  They rely on each other in this case because without PHP, nothing would be processed or displayed to the user; and without MySQL, there would be no data for PHP to show
 
+## So my next step... Download and Install PHP
+* In my browser I now type, php download and choose the **php.net** link
+* I select the lates version of Windows Downloads --> And then download the Non Thread Safe (NTS) Zip file --> Navigate to the folder and extract it
+* Rename the file by deleting everything after the version number, in my case it is **php-8.4.6-nts**
+* I drag this newly named file to my Local Disk (C:) Drive:
+![image](https://github.com/user-attachments/assets/31db15b3-08d8-4f51-9c0f-05ad63475dba)
+
+***
+
+* Now that I am inside my C Drive I have to open my php folder, and in the address bar above I copy the path: 
+![image](https://github.com/user-attachments/assets/f947f0d5-2564-4428-abf4-7e2a6e552117)
+***
+
+* 
 
 ## Now I can access my own html document through localhost
 
 ## References
 * https://youtu.be/8Dx7a8cYWdY?si=IByKveYLdM3TQ9G1
-* 
+* https://youtu.be/xJMFkKmczlQ?si=TyuJPFh_xsU_HFOM 
