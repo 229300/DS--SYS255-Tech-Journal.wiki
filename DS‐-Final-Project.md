@@ -158,7 +158,25 @@ Save as, with the filename: **index.html**
 * After running the installer successfully I go back in to repair it just in case
 * I reboot my Windows Server and type **php -v**, and I get the desired response
 
-##Installing FastCGI
+## Installing FastCGI
+* Open Server Manager
+* Click “Add roles and features”
+* Click Next through the prompts until you reach “Server Roles”
+* Under Web Server (IIS) --> Web Server --> Application Development --> Check: CGI
+* Click Next --> Install
+
+## Back to IIS Manager
+* I select my ad01 --> and Select FastCGI --> Add
+* Type my php path:
+![image](https://github.com/user-attachments/assets/e3c6e3a6-b9d1-4dd9-acb0-f330c4fdc993)
+***
+
+* Navigate to Handler Mappings (same place as fastcgi)
+* Add module mapping:
+![image](https://github.com/user-attachments/assets/67e752c3-10c7-48d0-819a-2f6f3d9bc8f4)
+***
+
+* 
 
 
 ## Now I can access my own html document through localhost
