@@ -151,12 +151,15 @@ Save as, with the filename: **index.html**
 ![image](https://github.com/user-attachments/assets/5420e3d1-4320-4567-8d3c-29e4ceb9b0e8)
 ***
 
-# I ran into another issue here, my command wasn't outputting the correct response, there was an error
+# Before this success I ran into another issue, my command wasn't outputting the correct response, there was an error.  To fix it I had to...
 
 ## Installing the correct Visual C++ Redistributables
 * The link to download and install the aforementioned redistributables is: https://aka.ms/vs/17/release/vc_redist.x64.exe
 * After running the installer successfully I go back in to repair it just in case
 * I reboot my Windows Server and type **php -v**, and I get the desired response
+
+##Installing FastCGI
+
 
 ## Now I can access my own html document through localhost
 
