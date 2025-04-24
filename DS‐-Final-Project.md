@@ -142,11 +142,25 @@ Save as, with the filename: **index.html**
 ***
 
 * Now in Windows Search I type: Variable --> And I open **Edit environment variables for your account** --> Select **Environment Variables**
-* Under system variables --> Path --> Edit --> New --> Paste the copied path
-* 
+* Under system variables --> Path --> Edit --> New --> Paste the copied path:
+![image](https://github.com/user-attachments/assets/92a7d335-2425-4df1-a549-050f0daf40d2)
+***
+
+
+* To test the success of PHPs downloading I open Command Prompt and type: **php -v**:
+![image](https://github.com/user-attachments/assets/5420e3d1-4320-4567-8d3c-29e4ceb9b0e8)
+***
+
+# I ran into another issue here, my command wasn't outputting the correct response, there was an error
+
+## Installing the correct Visual C++ Redistributables
+* The link to download and install the aforementioned redistributables is: https://aka.ms/vs/17/release/vc_redist.x64.exe
+* After running the installer successfully I go back in to repair it just in case
+* I reboot my Windows Server and type **php -v**, and I get the desired response
 
 ## Now I can access my own html document through localhost
 
 ## References
 * https://youtu.be/8Dx7a8cYWdY?si=IByKveYLdM3TQ9G1
-* https://youtu.be/xJMFkKmczlQ?si=TyuJPFh_xsU_HFOM 
+* https://youtu.be/xJMFkKmczlQ?si=TyuJPFh_xsU_HFOM
+* https://youtu.be/n04w2SzGr_U?si=-cZkIGbbsuP2EQPZ
