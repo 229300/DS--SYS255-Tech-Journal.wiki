@@ -178,6 +178,12 @@ Save as, with the filename: **index.html**
 
 * 
 
+# A different error:
+![image](https://github.com/user-attachments/assets/6f0d000b-b34c-4e6b-8e2e-53e3919530d0)
+***
+
+* 
+
 
 ## Now I can access my own html document through localhost
 
