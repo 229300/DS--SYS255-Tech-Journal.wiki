@@ -105,6 +105,33 @@ Save as, with the filename: **index.html**
 ***
 
 ## Installing Wordpress
+* In Microsoft Edge I search **wordpress download** and select the **.org** link
+* Download the latest version --> Go to the file and **Extract All** --> Then I select browse --> **Local Disk (C:)** --> **inetpub** --> **wwwroot**
+* Now inside the **wwwroot** file there should be a wordpress file folder that I'm going to open
+* I have to locate the **wp-config-sample.php** file and rename it **wp-config.php**
+* Then I open the file with Notepad
+* I'm only going to edit the database for WordPress (DB_NAME), the database username (DB_USER), and the database password (DB_PASSWORD)
+* They should now display the following:
+![image](https://github.com/user-attachments/assets/d6b9e106-07a4-4582-be63-90b81a1638bc)
+***
+
+* After saving this file, I close it and open the **wp-admin** folder and locate the **install.php** file:
+![image](https://github.com/user-attachments/assets/4065b8c8-2431-46b0-b26a-db2f561af41c)
+***
+
+* Now that I know it's there I select the **wordpress\wp-admin** part of the path and search **localhost/wordpress\wp-admin/install.php** in my browser
+
+# When I was first doing this I received an error code, now let's find the issue:
+![image](https://github.com/user-attachments/assets/68f01ffb-7483-44c6-b81e-d5493ac19ba3)
+***
+
+* I was originally under the impression that **MySQL** would be needed for this project because it's the database that stores my site's content and settings
+* I didn't know **php** is the code that runs wordpress while **MySQL** is the database that stores the settings.  They rely on each other in this case because without PHP, nothing would be processed or displayed to the user — and without MySQL, there would be no data for PHP to show
+* 
+
 
 ## Now I can access my own html document through localhost
 
+## References
+* https://youtu.be/8Dx7a8cYWdY?si=IByKveYLdM3TQ9G1
+* 
