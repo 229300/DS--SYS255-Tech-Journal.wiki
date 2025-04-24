@@ -137,10 +137,12 @@ Save as, with the filename: **index.html**
 
 ***
 
-* Now that I am inside my C Drive I have to open my php folder, and in the address bar above I copy the path: 
-![image](https://github.com/user-attachments/assets/f947f0d5-2564-4428-abf4-7e2a6e552117)
+* Now that I am inside my C Drive I have to open my php folder, and in the address bar above I copy the path:
+![image](https://github.com/user-attachments/assets/2579d461-f375-44ca-811a-6478e1c5cad5)
 ***
 
+* Now in Windows Search I type: Variable --> And I open **Edit environment variables for your account** --> Select **Environment Variables**
+* Under system variables --> Path --> Edit --> New --> Paste the copied path
 * 
 
 ## Now I can access my own html document through localhost
