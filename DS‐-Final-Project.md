@@ -175,10 +175,8 @@ SSL Certificate: Choose the one I made
 ***
 
 ## Completion Test
-https://drive.google.com/open?id=1_eZkFrZsThIRkUl8-DGNQFZpOG-UqWgb&usp=drive_copy
-
-https://drive.google.com/open?id=1u52JOV3EvULZciLGXk1sB7v8slij8B_h&usp=drive_copy
-
+[Video 1] 
+[Video 2]
 
 
 # When I was first doing this I received an error code:
