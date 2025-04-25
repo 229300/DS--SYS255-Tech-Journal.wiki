@@ -3,10 +3,16 @@
 
 
 ## Description
-Using research from prior labs, YouTube, and so on I installed and configured a **Windows IIS Web Server** on VM Workstation on **Windows Server**.  In addition I used HTTPS to host WordPress.  
+* I installed and configured IIS using VMware Workstation on a **Windows Server**
+* Made a Wordpress Website
+* In addition I used HTTPS to host WordPress.  
 
 ## Overview
 * Used Windows Server, Server Manager to install and configure Windows IIS
+* Using research from prior labs, YouTube, and other sources to learn what is necessary for Web Server
+* Download the necessary resources for everything to work **(php, MySQL, C++ redist, wordpress, etc)**
+* Configure a working Wordpress Website
+* Get the website to load using HTTPS
 
 
 
@@ -185,9 +191,9 @@ Save as, with the filename: **index.html**
 * 
 
 
-## Now I can access my own html document through localhost
 
 ## References
-* https://youtu.be/8Dx7a8cYWdY?si=IByKveYLdM3TQ9G1
 * https://youtu.be/xJMFkKmczlQ?si=TyuJPFh_xsU_HFOM
+* https://aka.ms/vs/17/release/vc_redist.x64.exe
 * https://youtu.be/n04w2SzGr_U?si=-cZkIGbbsuP2EQPZ
+* https://youtu.be/g2noQ2SW-7g?si=HCU1FVjExEdWQuHS
