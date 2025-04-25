@@ -193,7 +193,9 @@ SSL Certificate: Choose the one I made
 ![image](https://github.com/user-attachments/assets/6f0d000b-b34c-4e6b-8e2e-53e3919530d0)
 ***
 
-
+## Wireshark Capture:
+![image](https://github.com/user-attachments/assets/6f22bb66-4fa5-4e91-8861-a58d2854226b)
+***
 
 
 ## References
