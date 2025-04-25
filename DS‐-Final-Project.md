@@ -171,7 +171,14 @@ IP Address: All unassigned or your specific IP
 
 Port: 443
 
-SSL Certificate: Choose the on I made
+SSL Certificate: Choose the one I made
+***
+
+## Completion Test
+https://drive.google.com/open?id=1_eZkFrZsThIRkUl8-DGNQFZpOG-UqWgb&usp=drive_copy
+
+https://drive.google.com/open?id=1u52JOV3EvULZciLGXk1sB7v8slij8B_h&usp=drive_copy
+
 
 # When I was first doing this I received an error code:
 ![image](https://github.com/user-attachments/assets/68f01ffb-7483-44c6-b81e-d5493ac19ba3)
@@ -180,58 +187,12 @@ SSL Certificate: Choose the on I made
 * I was originally under the impression that **MySQL** would be needed for this project because it's the database that stores my site's content and settings
 * I didn't know **php** is the code that runs wordpress while **MySQL** is the database that stores the settings.  They rely on each other in this case because without PHP, nothing would be processed or displayed to the user; and without MySQL, there would be no data for PHP to show
 
-## So my next step... Download and Install PHP
-* In my browser I now type, php download and choose the **php.net** link
-* I select the lates version of Windows Downloads --> And then download the Non Thread Safe (NTS) Zip file --> Navigate to the folder and extract it
-* Rename the file by deleting everything after the version number, in my case it is **php-8.4.6-nts**
-* I drag this newly named file to my Local Disk (C:) Drive:
-![image](https://github.com/user-attachments/assets/31db15b3-08d8-4f51-9c0f-05ad63475dba)
 
-***
-
-* Now that I am inside my C Drive I have to open my php folder, and in the address bar above I copy the path:
-![image](https://github.com/user-attachments/assets/2579d461-f375-44ca-811a-6478e1c5cad5)
-***
-
-* Now in Windows Search I type: Variable --> And I open **Edit environment variables for your account** --> Select **Environment Variables**
-* Under system variables --> Path --> Edit --> New --> Paste the copied path:
-![image](https://github.com/user-attachments/assets/92a7d335-2425-4df1-a549-050f0daf40d2)
-***
-
-
-* To test the success of PHPs downloading I open Command Prompt and type: **php -v**:
-![image](https://github.com/user-attachments/assets/5420e3d1-4320-4567-8d3c-29e4ceb9b0e8)
-***
-
-# Before this success I ran into another issue, my command wasn't outputting the correct response, there was an error.  To fix it I had to...
-
-## Installing the correct Visual C++ Redistributables
-* The link to download and install the aforementioned redistributables is: https://aka.ms/vs/17/release/vc_redist.x64.exe
-* After running the installer successfully I go back in to repair it just in case
-* I reboot my Windows Server and type **php -v**, and I get the desired response
-
-## Installing FastCGI
-* Open Server Manager
-* Click “Add roles and features”
-* Click Next through the prompts until you reach “Server Roles”
-* Under Web Server (IIS) --> Web Server --> Application Development --> Check: CGI
-* Click Next --> Install
-
-## Back to IIS Manager
-* I select my ad01 --> and Select FastCGI --> Add
-* Type my php path:
-![image](https://github.com/user-attachments/assets/e3c6e3a6-b9d1-4dd9-acb0-f330c4fdc993)
-***
-
-
-
-* 
 
 # A different error:
 ![image](https://github.com/user-attachments/assets/6f0d000b-b34c-4e6b-8e2e-53e3919530d0)
 ***
 
-* 
 
 
 
