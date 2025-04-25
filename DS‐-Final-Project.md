@@ -175,8 +175,9 @@ SSL Certificate: Choose the one I made
 ***
 
 ## Completion Test
-[Video 1] 
-[Video 2]
+[Video 1] https://drive.google.com/file/d/1u52JOV3EvULZciLGXk1sB7v8slij8B_h/view?usp=drive_link
+
+[Video 2] https://drive.google.com/file/d/1_eZkFrZsThIRkUl8-DGNQFZpOG-UqWgb/view?usp=drive_link
 
 
 # When I was first doing this I received an error code:
