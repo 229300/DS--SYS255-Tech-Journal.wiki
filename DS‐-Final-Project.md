@@ -24,69 +24,46 @@
 
 Password: **Ch@mpl@1n!22**
 
-* Navigate to the **Windows Server 2025** workstation
-* Go to Local Server --> Select Computer Name --> Rename --> ad01-daniel --> Restart VM
+* Navigate to the **Server Manager**
 * Go to the Dashboard --> Manage --> Add Roles and Features
 * Click Next --> Select Role-based or feature-based installation --> Next Until **Server Roles**
-* Select **Web Server IIS** --> Add Features
+* Select **Web Server IIS** --> Add Features --> Role Services
+* Check Custom Logging, Logging Tools --> Expand Application Development and check ASP.NET 4.8, CGI, IIS Management Console, IIS Management Scripts and Tools
 * Next Until Confirmation --> Select Restart Automatically if required --> Install
 
 Should look like: ![image](https://github.com/user-attachments/assets/1dd16015-c51f-4afc-bf52-6c1abcb560f9)
-
-Now Close Server Manager
-
-## Navigate to **Windows Tools** --> **Internet Information Services (IIS) Manager**
-![image](https://github.com/user-attachments/assets/bee7cb79-722a-404d-bca9-76a36dbcc1cb)
-
-Since I renamed it to ad01-daniel (because that's what I'm used too), I expand **AD01-DANIEL** and then I expand **Sites**
-
-* Select Default Web Site
-* Run **iexplore** (by typing into Windows Search), Microsoft Edge (I used this one), or Google Chrome and search up **localhost** or type the IP address of the machine
-In this case it is: **192.168.75.136**
-
-
-
-* Navigate to **File Explore** --> Local Disk (C:) --> **inetpub** --> **wwwroot**: 
-![image](https://github.com/user-attachments/assets/b1fbe08b-6bdc-4b84-aebc-f6b5ae28acdb)
 ***
 
-## Currently my local host looks like: 
-![image](https://github.com/user-attachments/assets/ab29bd8a-b145-41aa-bb72-02340b7171d8)
-***
+* Now Close Server Manager
 
-
-* Now back inside **wwwroot**, Right Click and Create a new Text Document --> Open it 
-* Inside the Notepad doc type something like: 
-![image](https://github.com/user-attachments/assets/ea6f2932-d4ef-4db0-ab65-283918cc60dc)
-***
-Save as, with the filename: **index.html**
-
-* Navigate back to Default Web Site --> Double Click Default Document --> Locate our **index.html** (not index.htm)
-* Select Move up on the right side until inxed.html is at the top:
-![image](https://github.com/user-attachments/assets/1ef8d84b-3f75-4026-9170-74070ed3952e)
-***
-* Close Internet Information Services (IIS) Manager
-* In wwwroot a **web.config** CONFIG File should be there now:
-![image](https://github.com/user-attachments/assets/694b0639-8be2-41bf-b9be-53a6116d121f)
-***
-
-* After reloading the localhost it should now display what I typed in the .html Text File:
-![image](https://github.com/user-attachments/assets/7c1f0fcf-f4fb-41da-9f95-7dc9a823d16f)
-
-## I have now successfully setup my own localhost
-
-
-## Now it's time to download MySQL because it is the database that WordPress will use to store my website's content and settings
-* In Microsoft Edge I simply type: mysql --> Then I navigate to the: MySQL Community Server link
-
-* Choose the **8.0.42** version and the Operating System: Microsoft Windows
-
-* Select Go to Download Page and select the link on the bottom, looks like: 
+## Downloading the necessary programs and files
+* **First** let's download MySQL 
+* Search mysql into the browser and choose the Installer link
+* Change the version to **8.0.x** and then download the bottom link: 
 ![image](https://github.com/user-attachments/assets/186f028c-73c7-43fa-a088-25dfef981ea2)
 ***
 
-* Once downloaded I navigate to the folder --> I right click and **Install** MySQL
-* When I chose my setup type I chose Custom so I could specifically install what I wanted
+* **Second** let's download php
+* Search php download in a browser and choose the .net link
+* Navigate to Windows Downloads
+* We're going to choose the **Non Thread Safe (NTS)** option because I'm using **IIS** and **php** for this project
+
+* **Third** let's use this link: **https://aka.ms/vs/17/release/vc_redist.x64.exe** I found in my research
+* This is Microsoft Visual C++ Redistributable support downloads
+
+* **Fourth** lets download URL Rewrite
+* In the browser go to **iis.net/downloads/microsoft/url-rewrite**
+* At the bottom I use the x64 download
+
+## Navigate to **Windows Tools** --> **Internet Information Services (IIS) Manager**
+![image](https://github.com/user-attachments/assets/bee7cb79-722a-404d-bca9-76a36dbcc1cb)
+***
+
+* Open File Explorer --> Downloads, and all my downloads should be here
+* Double-click on the mysql-installer file
+
+## MySQL Installer
+* Now I'm going to choose custom to decide what exactly I want in my setup
 * I make sure **MySQL Server 8.0.42 - X64** and **MySQL Workbench 8.0.42 - X64** are to be installed: 
 ![image](https://github.com/user-attachments/assets/b4a8840d-b1c8-4f95-8011-077dce7e305b)
 ***
@@ -104,11 +81,34 @@ Save as, with the filename: **index.html**
 ![image](https://github.com/user-attachments/assets/ee9dd37d-6426-4fa6-8030-00744f8670a6)
 ***
 
-* I now select **Local instance MySQL80**, type the root password, and have now successfully logged into the Workbench
-* Next, I navigate to the **MySQL 8.0 Command Link Client**, using Windows Search, and run it
-* After logging in using my root password I type the following commands outlined in red:
-![image](https://github.com/user-attachments/assets/e6936f47-5b1f-4c01-98e6-580f6448476b)
+## MySQL Workbench
+* Since it booted up on it's own I select where it says root and I use the credentials that were just set
+* We're going to make a new schema so I select the: ![image](https://github.com/user-attachments/assets/0aae4673-b009-440f-8ef2-3fa93c1d3629) icon
+* Name: **wordpress**
+* Apply the changes
+* Next, I select **Users and Privileges** --> root --> Schema Privileges --> Add entry --> Selected schema: **wordpress**
+* Where the privileges are press **Select All** --> Apply
+
+## Configuring php
+* In File Explorer after extracting the **php-8.24-nts-Win32-vs16-x64** download, rename the file simply to: **php**
+* Move it from the downloads into **Local Disk (C:)**
+* Navigate to Settings --> System --> About --> Advanced system settings --> Environment Variables --> Under System Variables choose path and select Edit
+* Select New --> Type **c:\php**
+* _In File explorer go to view and make sure there's a check in File name extensions_
+* Now in the php file, locate php.ini-production and rename it **php.ini**
+* Edit in notepad, find and uncomment the following:
+
+**cgi.force_redirect = 0**
+**cgi.fix_pathinfo = 1**
+**fastcgi.impersonate = 1**
+**fastcgi.logging = 0**
+**extension=mysqli**
+**extension=pdo_mysql**
+
 ***
+
+* Back in downloads double click: VC_redist.x64.exe and install it
+* 
 
 ## Installing Wordpress
 * In Microsoft Edge I search **wordpress download** and select the **.org** link
