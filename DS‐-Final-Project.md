@@ -99,10 +99,15 @@ Should look like: ![image](https://github.com/user-attachments/assets/1dd16015-c
 * Edit in notepad, find and uncomment the following:
 
 **cgi.force_redirect = 0**
+
 **cgi.fix_pathinfo = 1**
+
 **fastcgi.impersonate = 1**
+
 **fastcgi.logging = 0**
+
 **extension=mysqli**
+
 **extension=pdo_mysql**
 
 ***
@@ -122,6 +127,7 @@ Should look like: ![image](https://github.com/user-attachments/assets/1dd16015-c
 * Set Application Pool Defaults --> Identity, 3 dots --> Custom account, set: 
 
 Username: ComputerName\administrator
+
 Password: Ch@mpl@1n!22
 
 * Go to Default Web Sites --> Basic Settings --> Press Select: Wordpress
@@ -142,8 +148,32 @@ Password: Ch@mpl@1n!22
 ***
 
 * Now that I know it's there I select the **wordpress\wp-admin** part of the path and search **localhost/wordpress\wp-admin/install.php** in my browser
+* Since it's successful:
 
-# When I was first doing this I received an error code, now let's find the issue:
+Site Title: Daniel's Website
+Username: user
+Password: Strong Password
+
+* Install Wordpress
+
+## Binding the Site to HTTPS
+* Back in IIS locate --> Click my Computer Name --> Find Server Certificates --> Create Self-Signed Certificate
+
+Frinedly name: WordPressLocalSSL
+
+Select certificate power: Personal
+
+* Now go to My Default Website --> Bindings --> Add
+
+Type: https
+
+IP Address: All unassigned or your specific IP
+
+Port: 443
+
+SSL Certificate: Choose the on I made
+
+# When I was first doing this I received an error code:
 ![image](https://github.com/user-attachments/assets/68f01ffb-7483-44c6-b81e-d5493ac19ba3)
 ***
 
