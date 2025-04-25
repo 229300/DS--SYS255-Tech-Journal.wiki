@@ -108,7 +108,23 @@ Should look like: ![image](https://github.com/user-attachments/assets/1dd16015-c
 ***
 
 * Back in downloads double click: VC_redist.x64.exe and install it
-* 
+
+## Back in IIS
+* Navigate to Handler Mappings (same place as fastcgi)
+* Add module mapping:
+![image](https://github.com/user-attachments/assets/3efa9e03-2da7-4a34-801f-09c0ac5ab37d)
+***
+
+* Request Restrictions --> Choose File or Folder
+* Go to Default Documents --> Add --> **default.php** and **index.php**
+* In FastCGI Settings --> Dounle click php --> Environment Variables click the 3 dots --> Add --> Name: PHP_FASTcgi_MAX_REQUESTS --> Value: 100000
+* In Application Pools --> Add Application Pool --> Name: Wordpress
+* Set Application Pool Defaults --> Identity, 3 dots --> Custom account, set: 
+
+Username: ComputerName\administrator
+Password: Ch@mpl@1n!22
+
+* Go to Default Web Sites --> Basic Settings --> Press Select: Wordpress
 
 ## Installing Wordpress
 * In Microsoft Edge I search **wordpress download** and select the **.org** link
@@ -118,7 +134,7 @@ Should look like: ![image](https://github.com/user-attachments/assets/1dd16015-c
 * Then I open the file with Notepad
 * I'm only going to edit the database for WordPress (DB_NAME), the database username (DB_USER), and the database password (DB_PASSWORD)
 * They should now display the following:
-![image](https://github.com/user-attachments/assets/d6b9e106-07a4-4582-be63-90b81a1638bc)
+![image](https://github.com/user-attachments/assets/2eb12e4d-56e7-452e-914f-c9f36282d509)
 ***
 
 * After saving this file, I close it and open the **wp-admin** folder and locate the **install.php** file:
@@ -177,10 +193,7 @@ Should look like: ![image](https://github.com/user-attachments/assets/1dd16015-c
 ![image](https://github.com/user-attachments/assets/e3c6e3a6-b9d1-4dd9-acb0-f330c4fdc993)
 ***
 
-* Navigate to Handler Mappings (same place as fastcgi)
-* Add module mapping:
-![image](https://github.com/user-attachments/assets/67e752c3-10c7-48d0-819a-2f6f3d9bc8f4)
-***
+
 
 * 
 
