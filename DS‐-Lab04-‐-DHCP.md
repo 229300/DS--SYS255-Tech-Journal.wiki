@@ -157,3 +157,5 @@ DHCP Request- the client receives the dhcp offer and selects one.  It then sends
 DHCP Acknowledgment (ACK)- The DHCP server receives the request and sends back a DHCP acknowledgment message confirming the assignment of the IP address.
 ***
 [Systemd Cheat Sheet](https://www.linux.com/training-tutorials/understanding-and-using-systemd/)
+
+[Vi / Vim Cheat Sheet (Ctrl F: Exiting)](https://vim.rtorr.com/)
